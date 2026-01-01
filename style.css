@@ -1,0 +1,6 @@
+
+body { font-family: Arial; text-align: center; background: var(--bg); color: var(--text); }
+:root { --bg:#fff; --text:#000; }
+.dark { --bg:#121212; --text:#fff; }
+input, button { padding:10px; margin:5px; }
+li { background:#e0e0e0; margin:8px; padding:8px; list-style:none; }
